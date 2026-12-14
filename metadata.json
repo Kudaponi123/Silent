@@ -1,0 +1,6 @@
+{
+  "name": "FIELDREC",
+  "description": "Consent-based Android field audio recorder and remote web operations dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

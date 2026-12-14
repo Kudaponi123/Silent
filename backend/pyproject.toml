@@ -1,0 +1,24 @@
+[project]
+name = "fieldrec-backend"
+version = "0.1.0"
+description = "FIELDREC FastAPI control, metadata, and signaling backend (Phase 1 foundation)"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.6,<1.0.0",
+  "uvicorn[standard]>=0.32.1,<1.0.0",
+  "pydantic>=2.10.3,<3.0.0",
+  "pydantic-settings>=2.6.1,<3.0.0",
+  "sqlalchemy>=2.0.36,<3.0.0",
+  "psycopg[binary]>=3.2.3,<4.0.0",
+  "alembic>=1.14.0,<2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.4,<9.0.0",
+  "httpx>=0.28.1,<1.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
